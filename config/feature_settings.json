@@ -1,0 +1,39 @@
+{
+  "length": null,
+  "mean": null,
+  "variance": null,
+  "standard_deviation": null,
+  "skewness": null,
+  "kurtosis": null,
+  "sum_values": null,
+  "autocorrelation": [
+    { "lag": 1 },
+    { "lag": 2 },
+    { "lag": 5 }
+  ],
+  "linear_trend": [
+    { "attr": "slope" }
+  ],
+  "fft_aggregated": [
+    { "aggtype": "spectral_entropy" }
+  ],
+  "mean_change": null,
+  "mean_abs_change": null,
+  "number_peaks": [
+    { "n": 5 }
+  ],
+  "abs_energy": null,
+  "count_above_mean": null,
+  "quantile": [
+    { "q": 0.75 }
+  ],
+  "augmented_dickey_fuller": [
+    { "attr": "pvalue" }
+  ],
+  "partial_autocorrelation": [
+    { "lag": 1 }
+  ],
+  "cid_ce": [
+    { "normalize": true }
+  ]
+}

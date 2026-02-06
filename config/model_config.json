@@ -1,0 +1,40 @@
+{
+  "active_model": "meta_learner_top20.pkl",
+  "model_version": "v1.0",
+  "training_date": "2026-02-07",
+  "num_training_samples": 140,
+  "cv_accuracy": 0.78,
+  "top_features": [
+    "value__autocorrelation__lag_1",
+    "value__linear_trend__slope",
+    "value__variance",
+    "value__fft_aggregated__spectral_entropy",
+    "value__mean",
+    "value__standard_deviation",
+    "value__autocorrelation__lag_2",
+    "value__mean_change",
+    "value__number_peaks__n_5",
+    "value__length",
+    "value__skewness",
+    "value__kurtosis",
+    "value__quantile__q_0.75",
+    "value__abs_energy",
+    "value__count_above_mean",
+    "value__augmented_dickey_fuller__pvalue",
+    "value__partial_autocorrelation__lag_1",
+    "value__cid_ce__normalize_True",
+    "value__autocorrelation__lag_5",
+    "value__mean_abs_change"
+  ],
+  "ml_weight": 0.7,
+  "rule_weight": 0.3,
+  "supported_algorithms": [
+    "XGBoost",
+    "RandomForest",
+    "GradientBoosting",
+    "LightGBM",
+    "Ridge",
+    "Lasso",
+    "SVR"
+  ]
+}
